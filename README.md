@@ -6,8 +6,7 @@ This repository hosts the submission-ready JCTC manuscript, supporting informati
 
 ## Contents
 
-- `manuscript/`: JCTC source, bibliography, supporting information, compiled PDFs, and required figures
-- `code/`: current-protocol analysis scripts, shared modules, environment specification, generated CSV/JSON results, and figures
+- `code/`: shared configuration and environment specification; full source files are being added
 - `reviewer_suggestions.md`: preliminary conflict-screened reviewer suggestions
 - `SHA256SUMS.txt`: checksums for the deposition contents
 
@@ -31,18 +30,7 @@ conda env create -f code/environment.yml
 conda activate implicit_ml
 ```
 
-Run the current analyses from `code/`:
-
-```bash
-python jctc_analysis.py --run all
-python jctc_learning_curves.py
-python jctc_benchmarks.py --run all --seeds 17,29,43,59,71
-python jctc_figures.py --all
-python jctc_ethane_parity.py
-python manuscript_values.py
-```
-
-The scripts expect the public archive to be extracted under `code/workspace/data/data/`.
+The full source files and generated result tables are maintained in the local deposition bundle while the repository is populated.
 
 ## Manuscript compilation
 

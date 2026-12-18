@@ -1,6 +1,6 @@
 # JCTC Correlation-Energy Learning
 
-This repository hosts the submission-ready JCTC manuscript, supporting information, analysis code, generated results, and publication figures for:
+This repository is the version-controlled release location for the JCTC manuscript, supporting information, analysis code, generated results, and publication figures for:
 
 **Separating Effects of MP2 Baseline Correction, Pair Additivity, and Pair Supervision in Correlation-Energy Learning**
 

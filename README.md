@@ -8,7 +8,6 @@ This repository hosts the submission-ready JCTC manuscript, supporting informati
 
 - `code/`: shared configuration and environment specification; full source files are being added
 - `reviewer_suggestions.md`: preliminary conflict-screened reviewer suggestions
-- `SHA256SUMS.txt`: checksums for the deposition contents
 
 ## Current protocol
 

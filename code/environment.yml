@@ -1,0 +1,17 @@
+name: implicit_ml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - pandas
+  - jupyter
+  - ipykernel
+  - tqdm
+  - pip
+  - pip:
+    - pymatgen
